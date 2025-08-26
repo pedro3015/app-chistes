@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --backgroud: #0d0d0d;
+  --primary-text: #ffffff;
+  --accent1: #00ff85;
+  --accent2: #1e90ff;
+  --hover-effect: #ff0099;
+}
+
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Noto Sans", sans-serif;
+  background-color: var(--backgroud);
+  color: var(--primary-text);
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.titulo {
+  text-align: center;
+}
+
+.contenedor-chiste {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: justify;
+}
+
+#chiste {
+  text-align: center;
+}
+
+.btn-chiste {
+  padding: 1rem;
+  border-radius: 2rem;
+  border-style: none;
+  color: var(--backgroud);
+  background-color: var(--accent1);
+  transition: ease-in 0.25s;
+  cursor: pointer;
+}
+
+.btn-chiste:hover {
+  color: var(--primary-text);
+  background-color: var(--hover-effect);
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
